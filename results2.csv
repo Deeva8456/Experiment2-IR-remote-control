@@ -1,0 +1,25 @@
+Timestamp,Mode,Equation,Result
+2026-11-09 14:20:37,Python/Serial (Keyboard),1+1,2
+2026-11-09 14:20:41,Python/Serial (Keyboard),2-1,1
+2026-11-09 14:20:48,Python/Serial (Keyboard),3*4,12
+2026-11-09 14:20:55,Python/Serial (Keyboard),4/2,2
+2026-11-09 14:21:22,Python/Serial (Keyboard),57*2,114
+2026-11-09 14:22:34,IR Remote,5+3,8
+2026-11-09 14:23:03,IR Remote,*838,Error: first number must be an integer from -128 to 127.
+2026-11-09 14:23:13,IR Remote,8+3,11
+2026-11-09 14:23:23,IR Remote,9*9,81
+2026-11-09 14:23:45,IR Remote,80-80,0
+2026-11-09 14:24:32,Python/Serial (Voice),2+5,7
+2026-11-09 14:24:39,Python/Serial (Voice),13-28,-15
+2026-11-09 14:24:48,Python/Serial (Voice),14/2,7
+2026-11-09 14:24:57,Python/Serial (Voice),5*10,50
+2026-11-09 14:25:09,Python/Serial (Voice),7/3,2.3333
+2026-11-09 14:25:27,Python/Serial (Voice),20/2,10
+2026-11-09 14:27:12,IR Remote,808,Error: first number must be an integer from -128 to 127.
+2026-11-09 14:27:30,IR Remote,74-5,69
+2026-11-09 14:28:34,Python/Serial (Keyboard),30-15,15
+2026-11-09 14:43:12,Python/Serial (Voice),2+19,21
+2026-11-09 14:43:23,Python/Serial (Voice),10-3,7
+2026-11-09 14:43:32,Python/Serial (Voice),4*16,64
+2026-11-09 14:43:42,Python/Serial (Voice),65/7,9.2857
+2026-11-09 13:43:19,IR Remote,42-22,20

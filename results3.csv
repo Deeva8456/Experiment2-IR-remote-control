@@ -1,0 +1,25 @@
+Timestamp,Mode,Equation,Result
+2026-11-09 14:30:09,Python/Serial (Keyboard),2-2,0
+2026-11-09 14:31:52,Python/Serial (Keyboard),40+60,100
+2026-11-09 14:31:57,Python/Serial (Keyboard),70+70,140
+2026-11-09 14:32:07,Python/Serial (Keyboard),18-8,10
+2026-11-09 14:32:14,Python/Serial (Keyboard),10/5,2
+2026-11-09 14:32:54,IR Remote,8+9,17
+2026-11-09 14:33:02,IR Remote,6*8,48
+2026-11-09 14:33:08,IR Remote,-7,"Error: use +, -, * or /. Example: 1+2"
+2026-11-09 14:33:14,IR Remote,6-3,3
+2026-11-09 14:33:54,Python/Serial (Voice),8*8,64
+2026-11-09 14:33:59,Python/Serial (Voice),9*6,54
+2026-11-09 14:34:06,Python/Serial (Voice),50/10,5
+2026-11-09 14:34:28,Python/Serial (Voice),22+100,122
+2026-11-09 14:34:39,Python/Serial (Voice),14-12,2
+2026-11-09 14:35:31,Python/Serial (Keyboard),23-19,4
+2026-11-09 14:35:38,Python/Serial (Keyboard),145-110,Error: first number must be an integer from -128 to 127.
+2026-11-09 14:35:51,Python/Serial (Keyboard),110-78,32
+2026-11-09 14:36:13,Python/Serial (Keyboard),22-22,0
+2026-11-09 14:36:22,Python/Serial (Keyboard),67/3,22.3333
+2026-11-09 14:36:32,Python/Serial (Keyboard),18-9,9
+2026-11-09 14:43:12,Python/Serial (Voice),2+19,21
+2026-11-09 14:43:23,Python/Serial (Voice),10-3,7
+2026-11-09 14:43:32,Python/Serial (Voice),4*16,64
+2026-11-09 14:43:42,Python/Serial (Voice),65/7,9.2857
