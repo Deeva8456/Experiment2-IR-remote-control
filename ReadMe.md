@@ -1,1 +1,3 @@
-## Test
+Designed and developed an interactive multifunctional calculator using Arduino C/C++ and Python. Integrated multiple input methods, including keyboard, infrared remote control and voice input, to allow users to perform calculations. Implemented serial communication between the Arduino and Python components and developed automated CSV logging to record calculations, timestamps and results.
+
+Tested and debugged the system, identified technical issues and improved functionality through troubleshooting. This project strengthened my programming, analytical thinking, data handling, problem-solving and attention-to-detail skills.
